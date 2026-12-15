@@ -19,12 +19,11 @@ I build machine learning and NLP projects, mostly in **healthcare, fintech and d
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**gan-synthetic-medical**](https://github.com/pradhithyaraj/gan-synthetic-medical) | Generates synthetic medical data with GANs for privacy-preserving ML | Python · PyTorch |
-| [**ecommerce-etl-analytics-pipeline**](https://github.com/pradhithyaraj/ecommerce-etl-analytics-pipeline) | End-to-end ETL and analytics pipeline for e-commerce data | Python · SQL · Pandas |
-| [**predict_deposit_subscription**](https://github.com/pradhithyaraj/predict_deposit_subscription) | Predicts which bank customers will subscribe to a term deposit | Python · scikit-learn |
-| [**Predicting_Employee_Attrition**](https://github.com/pradhithyaraj/Predicting_Employee_Attrition) | Classifies employees at risk of leaving to support HR decisions | Python · scikit-learn |
-| [**Breast-Cancer-Classification**](https://github.com/pradhithyaraj/Breast-Cancer-Classification) | Classifies tumours as benign or malignant | Python · scikit-learn |
-| [**Car-Price-Prediction**](https://github.com/pradhithyaraj/Car-Price-Prediction) | Regression model for used-car price estimation | Python · scikit-learn |
+| [**ecommerce-etl-analytics-pipeline**](https://github.com/pradhithyaraj/ecommerce-etl-analytics-pipeline) | ETL pipeline on ~100k Olist orders → SQLite, revenue analysis, delivery-delay model with SHAP | Python · Pandas · SQLite |
+| [**predict_deposit_subscription**](https://github.com/pradhithyaraj/predict_deposit_subscription) | Predicts term-deposit subscribers on imbalanced bank data (SMOTE, LightGBM) | Python · scikit-learn |
+| [**Predicting_Employee_Attrition**](https://github.com/pradhithyaraj/Predicting_Employee_Attrition) | Flags employees at risk of leaving and explains why with SHAP | Python · XGBoost · SHAP |
+| [**Breast-Cancer-Classification**](https://github.com/pradhithyaraj/Breast-Cancer-Classification) | Compares 5 classifiers for tumour diagnosis; 97.4% accuracy, 98.6% recall | Python · scikit-learn |
+| [**Car-Price-Prediction**](https://github.com/pradhithyaraj/Car-Price-Prediction) | Predicts car prices; Random Forest R² = 0.95 | Python · scikit-learn |
 
 ### 🛠️ Tech stack
 
