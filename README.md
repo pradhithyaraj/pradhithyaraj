@@ -20,7 +20,7 @@ I build machine learning and NLP projects, mostly in **healthcare, fintech and d
 | Project | What it does | Stack |
 |---|---|---|
 | [**ecommerce-etl-analytics-pipeline**](https://github.com/pradhithyaraj/ecommerce-etl-analytics-pipeline) | ETL pipeline on ~100k Olist orders → SQLite, revenue analysis, delivery-delay model with SHAP | Python · Pandas · SQLite |
-| [**predict_deposit_subscription**](https://github.com/pradhithyaraj/predict_deposit_subscription) | Predicts term-deposit subscribers on imbalanced bank data (SMOTE, LightGBM) | Python · scikit-learn |
+| [**predict_deposit_subscription**](https://github.com/pradhithyaraj/predict_deposit_subscription) | Ranks bank customers by subscription likelihood; top 20% of calls reach 56% of subscribers (2.8× random) | Python · scikit-learn |
 | [**Predicting_Employee_Attrition**](https://github.com/pradhithyaraj/Predicting_Employee_Attrition) | Flags employees at risk of leaving and explains why with SHAP | Python · XGBoost · SHAP |
 | [**Breast-Cancer-Classification**](https://github.com/pradhithyaraj/Breast-Cancer-Classification) | Compares 5 classifiers for tumour diagnosis; 97.4% accuracy, 98.6% recall | Python · scikit-learn |
 | [**Car-Price-Prediction**](https://github.com/pradhithyaraj/Car-Price-Prediction) | Predicts car prices; Random Forest R² = 0.95 | Python · scikit-learn |
